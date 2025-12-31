@@ -1,0 +1,12 @@
+  .input-text{
+        padding: 12px 15px;
+        border: 1px solid grey;
+        border-radius:10px;
+        font-size:15px;
+        flex-grow: 1;
+      }
+
+      .chat-input-div{
+        display:flex;
+        margin-bottom: 60px;
+      }
